@@ -1,0 +1,27 @@
+[
+  {
+    "execution_id": "e688045d-ffe7-4034-8147-92235aed4c51",
+    "parent_execution": "0000000000000000000000000000000000000000000000000000000000000000",
+    "policy_version": "1.0",
+    "kernel_version": "1.0",
+    "input_hash": "ac913ac400906153cecd3b506e6f8eec5b179f5464724b5862fc1234101d4700",
+    "output_hash": "ac913ac400906153cecd3b506e6f8eec5b179f5464724b5862fc1234101d4700",
+    "proof_hash": "ac913ac400906153cecd3b506e6f8eec5b179f5464724b5862fc1234101d4700",
+    "receipt_hash": "fa9e28e5d044a374096aa70f42e470a36d73c1fedd4d080e9dbd1d74a171df7a",
+    "start_time": 1783663649.5680487,
+    "end_time": 1783663649.56805,
+    "status": "completed",
+    "receipt": {
+      "execution_id": "e688045d-ffe7-4034-8147-92235aed4c51",
+      "result": 838102050,
+      "parent_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt_hash": "fa9e28e5d044a374096aa70f42e470a36d73c1fedd4d080e9dbd1d74a171df7a"
+    },
+    "task_input": {
+      "multiply": [
+        12345,
+        67890
+      ]
+    }
+  }
+]
