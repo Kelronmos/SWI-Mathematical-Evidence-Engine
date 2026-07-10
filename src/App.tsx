@@ -18,10 +18,10 @@ export default function App() {
   const [entropy, setEntropy] = useState(0.0014);
 
   const initialRows = [
-    { id: "001", operation: "INIT_BINDING", identity: "SBK_TK_91a029...", match: "100.00%", status: "[ VERIFIED ]", type: "success" },
-    { id: "002", operation: "GOVERNANCE_CHECK", identity: "SBK_TK_44f122...", match: "100.00%", status: "[ VERIFIED ]", type: "success" },
-    { id: "003", operation: "RESOURCE_ALLOC", identity: "SBK_TK_88e412...", match: "100.00%", status: "[ VERIFIED ]", type: "success" },
-    { id: "004", operation: "REASONING_STEP", identity: "SBK_TK_ERROR_X", match: "--", status: "[ DRIFT_DETECTED ]", type: "error" },
+    { id: "001", operation: "INIT_BINDING", identity: "PUB_KEY_91a029...", match: "100.00%", status: "[ VERIFIED ]", type: "success" },
+    { id: "002", operation: "GOVERNANCE_CHECK", identity: "PUB_KEY_44f122...", match: "100.00%", status: "[ VERIFIED ]", type: "success" },
+    { id: "003", operation: "RESOURCE_ALLOC", identity: "PUB_KEY_88e412...", match: "100.00%", status: "[ VERIFIED ]", type: "success" },
+    { id: "004", operation: "REASONING_STEP", identity: "PUB_KEY_ERROR_X", match: "--", status: "[ DRIFT_DETECTED ]", type: "error" },
     { id: "005", operation: "PENDING_VERIF...", identity: "WAITING_FOR_RECEIPT", match: "--", status: "QUEUED", type: "pending" },
   ];
 
@@ -249,7 +249,7 @@ export default function App() {
               <div className="grid grid-cols-12 gap-2 text-[10px] border-b border-[#222] pb-2 text-[#666]">
                 <div className="col-span-1">NODE</div>
                 <div className="col-span-3">OPERATION</div>
-                <div className="col-span-4">IDENTITY/TOKEN</div>
+                <div className="col-span-4">IDENTITY/PUBLIC KEY</div>
                 <div className="col-span-2">REPLAY_MATCH</div>
                 <div className="col-span-2 text-right">STATUS</div>
               </div>
